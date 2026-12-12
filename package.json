@@ -10,7 +10,7 @@
     "keccak256": "1.0.2",
     "mathjs": "4.4.2",
     "ethers": "5.0.0",
-    "merkletreejs": "0.2.13",
+    "merkletreejs": "0.6.0",
     "yargs": "16.0.3"
   },
   "author": "victor tran",
